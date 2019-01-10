@@ -6,7 +6,7 @@ Open Player is an open source player to make video streaming easier ! If you wan
   1. [Install via npm / yarn](https://github.com/gbentaieb/open-player/wiki/Install-via-npm---yarn)
 
 ## Api
-  1. [Instanciation]()
+  1. [Instanciation](https://github.com/gbentaieb/open-player/wiki/Instanciation)
   2. [Methods]()
 
 ## Demo
