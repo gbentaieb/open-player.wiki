@@ -7,7 +7,7 @@ Open Player is an open source player to make video streaming easier ! If you wan
 
 ## Api
   1. [Instanciation](https://github.com/gbentaieb/open-player/wiki/Instanciation)
-  2. [Methods]()
+  2. [Methods](https://github.com/gbentaieb/open-player/wiki/Methods)
 
 ## Demo
 You can find a working demo [here](https://gbentaieb.github.io/open-player/)
