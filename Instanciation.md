@@ -12,7 +12,7 @@ const player = new OpenPlayer(container, config);
 This will create player and launch a video according to the parameters you gave.
 
 ## Parameters
-**1. Container**
+### 1. Container
 
 The container is the DOM element that the player will use to render itself.
 Example:
@@ -32,7 +32,7 @@ const container = document.getElementById('playerContainer');
 
 The player will modify the style of the container. It will mainly add a 100% width and height, and a black background color. We strongly suggest that you leave this container style blank, and modify only the wrapper element style.
 
-**2. Config**
+### 2. Config
 This is the object that will tell the player the content you want to play, and how you want to customize the player. It is an object with the following parameters:
 
 | name          | description           | default Value  |  required  |
