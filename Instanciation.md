@@ -52,3 +52,27 @@ const config = {
 
 const player = new OpenPlayer(container, config);
 ```
+
+## Warnings
+### Clean before you leave
+Once you are done using the player, do not forget to call `player.destroy()` to remove the player from the dom and clean all it properly. Note that once you called destroy, you cannot use the player instance anymore. If you want to play another video using OpenPlayer you will have to create a new instance.
+
+### Autoplay feature
+Some browser (chrome and safari) have strict policy on when a video can be launched. Therefore, to have a better experience on your website, we strongly recommend you to create a new player just after a user interaction (click on a button) like so:
+
+```javascript
+import OpenPlayer from 'open-player';
+
+const launchPlayerButton = document.getElementById('launchPlayerButton');
+const container = document.getElementById('playerContainer');
+const config = {
+  url: 'https://www.dash.com/test.mpd',
+  mainColor: '#dd2c00',
+}
+
+launchPlayerButton.onclick = () => {
+  const player = new OpenPlayer(container, config);
+}
+```
+
+If you do not do this, you might experience videos being launched in paused, and not played automatically.
