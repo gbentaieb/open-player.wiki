@@ -4,7 +4,7 @@
 After having installed OpenPlayer in your project (checkout doc [here](https://github.com/gbentaieb/open-player/wiki/Install-via-npm---yarn)), you can instanciate a player using the OpenPlayer API:
 
 ```javascript
-import OpenPlayer from 'open-player'
+import OpenPlayer from '@guilf/open-player'
 
 const player = new OpenPlayer(container, config);
 ```
@@ -42,7 +42,7 @@ This is the object that will tell the player the content you want to play, and h
 
 Full example:
 ```javascript
-import OpenPlayer from 'open-player';
+import OpenPlayer from '@guilf/open-player';
 
 const container = document.getElementById('playerContainer');
 const config = {
@@ -61,7 +61,7 @@ Once you are done using the player, do not forget to call `player.destroy()` to 
 Some browser (chrome and safari) have strict policy on when a video can be launched. Therefore, to have a better experience on your website, we strongly recommend you to create a new player just after a user interaction (click on a button) like so:
 
 ```javascript
-import OpenPlayer from 'open-player';
+import OpenPlayer from '@guilf/open-player';
 
 const launchPlayerButton = document.getElementById('launchPlayerButton');
 const container = document.getElementById('playerContainer');
