@@ -11,3 +11,6 @@ Open Player is an open source player to make video streaming easier ! If you wan
 
 ## Demo
 You can find a working demo [here](https://gbentaieb.github.io/open-player/)
+
+## Contribute
+You want to contribute ? Find all the details [here](https://github.com/gbentaieb/open-player/wiki/Contribute)
